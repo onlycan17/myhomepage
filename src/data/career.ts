@@ -2,6 +2,12 @@ import type { CareerItem } from "@/types/content";
 
 export const careerTimeline: CareerItem[] = [
   {
+    company: "스타랩스",
+    role: "수석",
+    period: "2026.10 ~ 2026.12",
+    summary: ["SK hynix Fab FP/LMS AI 에이전트 챗봇 신규 개발을 맡았습니다."],
+  },
+  {
     company: "위드런(WithRun)",
     role: "공공사업 2부 부장",
     period: "2024.07 ~ 2026.06",

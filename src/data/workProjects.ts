@@ -2,6 +2,14 @@ import type { WorkProject } from "@/types/content";
 
 export const workProjects: WorkProject[] = [
   {
+    title: "Fab FP/LMS Agent 구축",
+    period: "2026.10 ~ 2026.12",
+    company: "SK hynix",
+    stack: ["Python", "FastAPI", "RAG", "LangChain", "LangGraph", "On-premise LLM", "Oracle", "GitLab"],
+    description:
+      "온프레미스 LLM과 RAG를 기반으로 Fab FP/LMS 업무를 지원하는 AI 에이전트 챗봇을 구축했습니다.",
+  },
+  {
     title: "온라인 기반 온독지수 측정 및 완독확인 지원 시스템",
     period: "2025.06 ~ 2025.10",
     company: "위드런",
